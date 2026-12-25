@@ -1,0 +1,901 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ROOTS Coffee &amp; Bistro | Ankara Kurtuluş</title>
+
+    <meta name="description"
+        content="ROOTS Coffee &amp; Bistro: Ankara Kurtuluş için tasarlanmış, kahve, tatlı, yemek menüsü ve rezervasyon deneyimi sunan örnek bir kafe web sitesi.">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <!-- Open Graph Etiketleri -->
+
+    <meta property="og:title" content="ROOTS Coffee &amp; Bistro | Ankara Kurtuluş">
+
+    <meta property="og:description"
+        content="Her fincanda bir hikâye. ROOTS Coffee &amp; Bistro örnek kafe web sitesini keşfedin.">
+
+    <meta property="og:type" content="website">
+
+    <meta property="og:locale" content="tr_TR">
+
+    <meta property="og:site_name" content="ROOTS Coffee &amp; Bistro">
+
+    <meta property="og:url" content="https://roots-coffee-bistro.alperipekci.workers.dev/">
+
+    <meta property="og:image" content="https://roots-coffee-bistro.alperipekci.workers.dev/images/og-image.png">
+
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="ROOTS Coffee &amp; Bistro tanıtım görseli">
+
+    <link rel="canonical" href="https://roots-coffee-bistro.alperipekci.workers.dev/">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                ROOTS
+                <span>COFFEE & Bistro</span>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-label="Menüyü aç" aria-expanded="false"
+                aria-controls="nav-links">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#home">Ana Sayfa</a>
+                <a href="#menu">Menü</a>
+                <a href="#about">Hakkımızda</a>
+                <a href="#contact">İletişim</a>
+
+                <a href="#reservation" class="nav-reservation-btn">
+                    Rezervasyon
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <main>
+
+        <section id="home" class="hero">
+
+            <div class="hero-content">
+
+                <span class="hero-location">
+                    KURTULUŞ · ANKARA
+                </span>
+
+                <h1>Her fincanda bir hikâye.</h1>
+
+                <p>
+                    Kahvenin, sohbetin ve hayatın buluştuğu yer.
+                    ROOTS Coffee & Bistro'ya hoş geldiniz.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#menu" class="btn btn-primary">
+                        Menüyü Keşfet
+                    </a>
+
+                    <a href="#reservation" class="btn btn-outline">
+                        Rezervasyon
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Dijital Menü -->
+
+        <section id="menu" class="menu-section">
+
+            <div class="section-heading">
+
+                <span class="section-subtitle">
+                    ROOTS LEZZETLERİ
+                </span>
+
+                <h2>Menümüz</h2>
+
+                <p>
+                    Özenle hazırlanan kahveler, taze lezzetler
+                    ve unutulmaz tatlar.
+                </p>
+
+            </div>
+
+            <div class="menu-filters">
+
+                <button type="button" class="filter-btn active" data-category="all">
+                    Tümü
+                </button>
+
+                <button type="button" class="filter-btn" data-category="hot">
+                    Sıcak İçecekler
+                </button>
+
+                <button type="button" class="filter-btn" data-category="cold">
+                    Soğuk İçecekler
+                </button>
+
+                <button type="button" class="filter-btn" data-category="dessert">
+                    Tatlılar
+                </button>
+
+                <button type="button" class="filter-btn" data-category="food">
+                    Yemekler
+                </button>
+
+            </div>
+
+
+            <div class="menu-grid">
+
+                <!-- Cappuccino -->
+
+                <article class="menu-card" data-category="hot">
+
+                    <img src="images/cappuccino.webp" alt="Süt köpüğü ve latte art ile Cappuccino" loading="lazy"
+                        class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Sıcak İçecekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Cappuccino</h3>
+
+                            <span class="menu-price">₺150</span>
+
+                        </div>
+
+                        <p>
+                            Yoğun espresso, sıcak süt ve kadifemsi
+                            süt köpüğünün mükemmel uyumu.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Americano -->
+
+                <article class="menu-card" data-category="hot">
+
+                    <img src="images/americano.webp" alt="Seramik fincanda sıcak Americano" loading="lazy"
+                        class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Sıcak İçecekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Americano</h3>
+
+                            <span class="menu-price">₺120</span>
+
+                        </div>
+
+                        <p>
+                            Espresso ve sıcak suyun dengeli
+                            birleşimiyle hazırlanan sade ve
+                            aromatik kahve.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Latte -->
+
+                <article class="menu-card" data-category="hot">
+
+                    <img src="images/latte.webp" alt="Cam bardakta süt köpüklü Latte" loading="lazy" class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Sıcak İçecekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Latte</h3>
+
+                            <span class="menu-price">₺145</span>
+
+                        </div>
+
+                        <p>
+                            Espresso, sıcak süt ve ipeksi süt
+                            köpüğüyle hazırlanan yumuşak içimli kahve.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Iced Latte -->
+
+                <article class="menu-card" data-category="cold">
+
+                    <img src="images/iced-latte.webp" alt="Buzlu süt ve espresso ile hazırlanan Iced Latte"
+                        loading="lazy" class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Soğuk İçecekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Iced Latte</h3>
+
+                            <span class="menu-price">₺165</span>
+
+                        </div>
+
+                        <p>
+                            Buz küpleri, taze süt ve yoğun espresso
+                            ile hazırlanan ferahlatıcı kahve.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Cold Brew -->
+
+                <article class="menu-card" data-category="cold">
+
+                    <img src="images/cold-brew.webp" alt="Cam bardakta buzlu Cold Brew kahve" loading="lazy"
+                        class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Soğuk İçecekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Cold Brew</h3>
+
+                            <span class="menu-price">₺160</span>
+
+                        </div>
+
+                        <p>
+                            Uzun süre soğuk demleme yöntemiyle
+                            hazırlanan, aromatik ve yumuşak içimli kahve.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Limonata -->
+
+                <article class="menu-card" data-category="cold">
+
+                    <img src="images/limonata.webp" alt="Taze limon, nane ve buz ile hazırlanan limonata" loading="lazy"
+                        class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Soğuk İçecekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Limonata</h3>
+
+                            <span class="menu-price">₺130</span>
+
+                        </div>
+
+                        <p>
+                            Taze sıkılmış limon, nane yaprakları
+                            ve buz ile hazırlanan ferahlatıcı
+                            ev yapımı limonata.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- San Sebastian Cheesecake -->
+
+                <article class="menu-card" data-category="dessert">
+
+                    <img src="images/san-sebastian.webp"
+                        alt="Karamelize yüzeyi ve orman meyveleriyle San Sebastian Cheesecake" loading="lazy"
+                        class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Tatlılar
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>San Sebastian</h3>
+
+                            <span class="menu-price">₺240</span>
+
+                        </div>
+
+                        <p>
+                            Karamelize üst yüzeyi ve kremsi dokusuyla
+                            İspanyol mutfağının eşsiz cheesecake lezzeti.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Brownie -->
+
+                <article class="menu-card" data-category="dessert">
+
+                    <img src="images/brownie.webp" alt="Vanilyalı dondurma ve çikolata soslu Brownie" loading="lazy"
+                        class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Tatlılar
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Brownie</h3>
+
+                            <span class="menu-price">₺195</span>
+
+                        </div>
+
+                        <p>
+                            Yoğun çikolatalı brownie, vanilyalı
+                            dondurma ve nefis çikolata sosuyla
+                            servis edilir.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Tiramisu -->
+
+                <article class="menu-card" data-category="dessert">
+
+                    <img src="images/tiramisu.webp" alt="Kakao ve mascarpone kremasıyla hazırlanan Tiramisu"
+                        loading="lazy" class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Tatlılar
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Tiramisu</h3>
+
+                            <span class="menu-price">₺220</span>
+
+                        </div>
+
+                        <p>
+                            Espresso ile ıslatılmış kedi dili bisküvileri,
+                            mascarpone kreması ve kakao ile hazırlanan
+                            klasik İtalyan tatlısı.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- ROOTS Burger -->
+
+                <article class="menu-card" data-category="food">
+
+                    <img src="images/roots-burger.webp" alt="ROOTS Burger ve çıtır patates kızartması" loading="lazy"
+                        class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Yemekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>ROOTS Burger</h3>
+
+                            <span class="menu-price">₺395</span>
+
+                        </div>
+
+                        <p>
+                            Dana köfte, cheddar peyniri, karamelize
+                            soğan ve özel ROOTS sosuyla hazırlanan
+                            burger, çıtır patates eşliğinde.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Tavuklu Sandviç -->
+
+                <article class="menu-card" data-category="food">
+
+                    <img src="images/tavuklu-sandvic.webp" alt="Izgara tavuklu sandviç ve çıtır patates kızartması"
+                        loading="lazy" class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Yemekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Tavuklu Sandviç</h3>
+
+                            <span class="menu-price">₺285</span>
+
+                        </div>
+
+                        <p>
+                            Izgara tavuk, taze marul, domates ve
+                            özel sosla hazırlanan ciabatta sandviç,
+                            çıtır patates eşliğinde.
+                        </p>
+
+                    </div>
+
+                </article>
+
+                <!-- Penne Alfredo -->
+
+                <article class="menu-card" data-category="food">
+
+                    <img src="images/penne-alfredo.webp" alt="Izgara tavuk ve parmesan peynirli Penne Alfredo"
+                        loading="lazy" class="menu-image">
+
+                    <div class="menu-card-content">
+
+                        <span class="menu-category">
+                            Yemekler
+                        </span>
+
+                        <div class="menu-card-header">
+
+                            <h3>Penne Alfredo</h3>
+
+                            <span class="menu-price">₺320</span>
+
+                        </div>
+
+                        <p>
+                            Kremalı Alfredo sosu, ızgara tavuk
+                            ve parmesan peyniriyle hazırlanan
+                            nefis İtalyan makarnası.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+
+        </section>
+
+        <!-- Hakkımızda Bölümü -->
+
+        <section id="about" class="about-section">
+
+            <div class="about-container">
+
+                <div class="about-image">
+
+                    <img src="images/about.webp" alt="ROOTS Coffee & Bistro sıcak ve samimi iç mekân tasarımı"
+                        loading="lazy" width="800" height="1000">
+
+                </div>
+
+                <div class="about-content">
+
+                    <span class="about-subtitle">
+                        BİZİM HİKÂYEMİZ
+                    </span>
+
+                    <h2>Kahveden çok daha fazlası.</h2>
+
+                    <p>
+                        ROOTS Coffee & Bistro, kahve tutkusunun,
+                        samimi sohbetlerin ve unutulmaz lezzetlerin
+                        buluştuğu bir yaşam alanı.
+                    </p>
+
+                    <p>
+                        Kurtuluş'un kalbinde, hayatın telaşına
+                        küçük bir mola vermek isteyen herkese
+                        sıcak ve huzurlu bir atmosfer sunuyoruz.
+                    </p>
+
+                    <p>
+                        Özenle hazırlanan kahvelerimiz, taze
+                        lezzetlerimiz ve doğal dekorasyonumuzla
+                        her ziyaretinizi özel bir ana dönüştürüyoruz.
+                    </p>
+
+                    <div class="about-signature">
+
+                        İyi kahve. Güzel insanlar. Gerçek anlar.
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- İletişim Bölümü -->
+
+        <section id="contact" class="contact-section">
+
+            <div class="contact-container">
+
+                <div class="contact-heading">
+
+                    <span class="contact-subtitle">
+                        BİZE ULAŞIN
+                    </span>
+
+                    <h2>Bir kahveye bekleriz.</h2>
+
+                    <p>
+                        Güzel sohbetler ve unutulmaz lezzetler
+                        için ROOTS'ta buluşalım.
+                    </p>
+
+                </div>
+
+                <div class="contact-grid">
+
+                    <div class="contact-card">
+
+                        <span class="contact-icon">📍</span>
+
+                        <h3>Konum</h3>
+
+                        <p>Kurtuluş / Ankara</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <span class="contact-icon">🕒</span>
+
+                        <h3>Çalışma Saatleri</h3>
+
+                        <p>Her gün</p>
+
+                        <p>09.00 - 23.00</p>
+
+                    </div>
+
+                    <div class="contact-card">
+
+                        <span class="contact-icon">📅</span>
+
+                        <h3>Rezervasyon</h3>
+
+                        <p>Yerinizi ayırtın.</p>
+
+                    </div>
+
+                </div>
+
+                <div class="contact-actions">
+
+                    <a href="#reservation" class="contact-btn">
+                        Rezervasyon Yap
+                    </a>
+
+                </div>
+
+                <p class="demo-note">
+                    Bu web sitesi örnek bir işletme projesidir.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Rezervasyon Bölümü -->
+
+        <section id="reservation" class="reservation-section">
+
+            <div class="reservation-container">
+
+                <div class="reservation-heading">
+
+                    <span class="reservation-subtitle">
+                        SİZE BİR YER AYIRDIK
+                    </span>
+
+                    <h2>Masanızı ayırtın.</h2>
+
+                    <p>
+                        ROOTS'ta güzel bir deneyim için
+                        ilk adımı atın.
+                    </p>
+
+                </div>
+
+                <form id="reservation-form" class="reservation-form">
+
+
+                    <div class="form-group">
+
+                        <label for="reservation-name">Adınız ve soyadınız</label>
+
+                        <input type="text" id="reservation-name" name="fullname" placeholder="Ad Soyad" required>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="reservation-phone">Telefon numaranız</label>
+
+                        <input type="tel" id="reservation-phone" name="phone" placeholder="05XX XXX XX XX" required>
+
+                    </div>
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="reservation-date">Tarih</label>
+
+                            <div class="date-time-wrapper">
+                                <input type="date" id="reservation-date" name="date" required>
+                                <span class="date-time-placeholder" aria-hidden="true">
+                                    Tarih seçiniz
+                                </span>
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="reservation-time">Saat</label>
+
+                            <div class="date-time-wrapper">
+                                <input type="time" id="reservation-time" name="time" min="09:00" max="22:00" required>
+                                <span class="date-time-placeholder" aria-hidden="true">
+                                    Saat seçiniz
+                                </span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="reservation-guests">Kişi sayısı</label>
+
+                        <select id="reservation-guests" name="guests" required>
+
+                            <option value="">Kişi sayısını seçin</option>
+                            <option value="1">1 Kişi</option>
+                            <option value="2">2 Kişi</option>
+                            <option value="3">3 Kişi</option>
+                            <option value="4">4 Kişi</option>
+                            <option value="5">5 Kişi</option>
+                            <option value="6">6 Kişi</option>
+                            <option value="7">7 Kişi</option>
+                            <option value="8">8 Kişi</option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="form-group">
+
+                        <label for="reservation-note">
+                            Özel istekleriniz (isteğe bağlı)
+                        </label>
+
+                        <textarea id="reservation-note" name="note" rows="4"
+                            placeholder="Varsa özel isteklerinizi yazabilirsiniz."></textarea>
+
+                    </div>
+
+                    <button type="submit" class="reservation-btn" disabled>
+
+                        Rezervasyon Oluştur
+
+                    </button>
+
+                    <p class="reservation-demo-note">
+                        Bu form demo amaçlıdır. Gerçek rezervasyon oluşturmaz.
+                    </p>
+
+
+                </form>
+
+                <!-- Rezervasyon Onay Mesajı -->
+
+                <div id="reservation-success" class="reservation-success" hidden>
+
+                    <div class="success-icon" aria-hidden="true">
+                        ✓
+                    </div>
+
+                    <h3>Teşekkür ederiz!</h3>
+
+                    <p id="success-message" role="status"></p>
+
+                    <div class="reservation-summary">
+
+                        <div class="summary-row">
+
+                            <span>📅 Tarih</span>
+
+                            <strong id="success-date"></strong>
+
+                        </div>
+
+                        <div class="summary-row">
+
+                            <span>🕒 Saat</span>
+
+                            <strong id="success-time"></strong>
+
+                        </div>
+
+                        <div class="summary-row">
+
+                            <span>👥 Kişi sayısı</span>
+
+                            <strong id="success-guests"></strong>
+
+                        </div>
+
+                    </div>
+
+                    <p class="reservation-demo-note">
+                        Bu işlem demo amaçlıdır.
+                        Gerçek rezervasyon oluşturulmamıştır.
+                    </p>
+
+                    <button type="button" id="new-reservation-btn" class="reservation-btn">
+
+                        Yeni Rezervasyon
+
+                    </button>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+
+
+    </main>
+    <!-- Footer Bölümü -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+
+                <div class="footer-logo">
+                    ROOTS
+                    <span>COFFEE &amp; Bistro</span>
+                </div>
+
+                <p>
+                    İyi kahve. Güzel insanlar. Gerçek anlar.
+                </p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <h3>Hızlı Bağlantılar</h3>
+
+                <a href="#home">Ana Sayfa</a>
+                <a href="#menu">Menü</a>
+                <a href="#about">Hakkımızda</a>
+                <a href="#contact">İletişim</a>
+                <a href="#reservation">Rezervasyon</a>
+
+            </div>
+
+            <div class="footer-info">
+
+                <h3>Bizi Ziyaret Edin</h3>
+
+                <p>📍 Kurtuluş / Ankara</p>
+                <p>🕒 Her gün 09:00 - 23:00</p>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 ROOTS Coffee &amp; Bistro</p>
+
+            <p class="footer-demo-note">
+                Bu web sitesi örnek bir işletme projesidir.
+            </p>
+
+            <p class="footer-credit">
+                Web Tasarım &amp; Geliştirme: Alper İpekçi
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- Yukarı Çık Butonu -->
+
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Sayfanın başına dön" title="Yukarı Çık"
+        hidden>
+        <span aria-hidden="true">↑</span>
+    </button>
+
+</body>
+
+</html>

@@ -1,0 +1,1272 @@
+/* Global renk değişkenleri */
+
+:root {
+    --primary-color: #202c24;
+    --secondary-color: #cbb58b;
+    --background-color: #f4ebd9;
+    --accent-color: #593c2b;
+    --text-color: #202c24;
+    --white-color: #ffffff;
+}
+
+/* CSS Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Genel sayfa ayarları */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Navbar tasarımı */
+
+.header {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+
+.logo {
+    display: flex;
+    flex-direction: column;
+
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    line-height: 1.2;
+}
+
+.logo span {
+    font-size: 10px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: var(--secondary-color);
+}
+
+/* Navigasyon bağlantıları */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 15px;
+    white-space: nowrap;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--secondary-color);
+}
+
+/* Rezervasyon butonu */
+
+.nav-reservation-btn {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.nav-links .reservation-btn:hover {
+    background-color: var(--background-color);
+    color: var(--primary-color);
+}
+
+/* Hero bölümü */
+
+.hero {
+    min-height: 85vh;
+    background-color: var(--primary-color);
+
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)),
+        url("images/hero-bg.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--background-color);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.hero-location {
+    display: inline-block;
+    color: var(--secondary-color);
+    font-size: 14px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 6vw, 72px);
+    font-family: Georgia, serif;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+/* Hero butonları */
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 30px;
+    border: 2px solid var(--secondary-color);
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--background-color);
+    border-color: var(--background-color);
+}
+
+.btn-outline {
+    color: var(--background-color);
+    background-color: transparent;
+}
+
+.btn-outline:hover {
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+}
+
+/* Hamburger menü butonu */
+
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+
+    width: 44px;
+    height: 44px;
+
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 26px;
+    height: 3px;
+
+    background-color: var(--background-color);
+    border-radius: 3px;
+
+    transition: transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+/* Mobil navigasyon */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        position: relative;
+        padding: 18px 20px;
+    }
+
+    .menu-toggle {
+        display: flex;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+        width: 100%;
+
+        background-color: var(--primary-color);
+
+        flex-direction: column;
+        gap: 25px;
+        padding: 30px 20px;
+
+        z-index: 1000;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+/* Hamburger menü animasyonu */
+
+.menu-toggle[aria-expanded="true"] span:nth-child(1) {
+    transform: translateY(9px) rotate(45deg);
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle[aria-expanded="true"] span:nth-child(3) {
+    transform: translateY(-9px) rotate(-45deg);
+}
+
+/* Dijital menü bölümü */
+
+.menu-section {
+    background-color: var(--background-color);
+    padding: 90px 20px;
+}
+
+/* Bölüm başlıkları */
+
+.section-heading {
+    max-width: 700px;
+    margin: 0 auto 40px;
+    text-align: center;
+}
+
+.section-subtitle {
+    display: inline-block;
+    color: var(--accent-color);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 48px);
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.section-heading p {
+    font-size: 17px;
+    color: var(--accent-color);
+}
+
+/* Kategori filtreleri */
+
+.menu-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 45px;
+}
+
+.filter-btn {
+    padding: 12px 24px;
+    border: 1px solid var(--primary-color);
+    border-radius: 30px;
+
+    background-color: transparent;
+    color: var(--primary-color);
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background-color: var(--primary-color);
+    color: var(--background-color);
+}
+
+/* Menü ürünlerinin grid düzeni */
+
+.menu-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+/* Ürün kartları */
+
+.menu-card {
+    background-color: var(--white-color);
+    border-radius: 16px;
+    overflow: hidden;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    transition: transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Ürün fotoğrafı */
+
+.menu-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Ürün bilgileri */
+
+.menu-card-content {
+    padding: 24px;
+}
+
+.menu-category {
+    display: block;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.menu-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.menu-card-header h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: var(--primary-color);
+}
+
+.menu-price {
+    font-size: 22px;
+    font-weight: bold;
+    color: var(--accent-color);
+    white-space: nowrap;
+}
+
+.menu-card-content p {
+    font-size: 15px;
+    color: var(--accent-color);
+    line-height: 1.7;
+}
+
+/* Mobil uyumlu ürün kartları */
+
+@media (max-width: 900px) {
+
+    .menu-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Hakkımızda Bölümü */
+
+.about-section {
+    background-color: #f4ebd9;
+    padding: 100px 20px;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.about-image img {
+    display: block;
+    width: 100%;
+    height: 600px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.about-subtitle {
+    display: block;
+    color: #593c2b;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.about-content h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1.2;
+    color: #202c24;
+    margin-bottom: 30px;
+}
+
+.about-content p {
+    color: #593c2b;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
+
+.about-signature {
+    border-top: 1px solid #cbb58b;
+    padding-top: 25px;
+    margin-top: 30px;
+    color: #202c24;
+    font-family: Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+    font-weight: 600;
+}
+
+/* Hakkımızda - Mobil Uyumluluk */
+
+@media (max-width: 768px) {
+
+    .about-section {
+        padding: 60px 20px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .about-image img {
+        height: 400px;
+        border-radius: 16px;
+    }
+
+    .about-content {
+        text-align: center;
+    }
+
+    .about-subtitle {
+        font-size: 12px;
+        letter-spacing: 3px;
+        margin-bottom: 15px;
+    }
+
+    .about-content h2 {
+        font-size: 34px;
+        margin-bottom: 25px;
+    }
+
+    .about-content p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .about-signature {
+        font-size: 20px;
+    }
+
+}
+
+/* İletişim Bölümü */
+
+.contact-section {
+    background-color: #202c24;
+    color: #f4ebd9;
+    padding: 100px 20px;
+}
+
+.contact-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.contact-subtitle {
+    display: block;
+    color: #cbb58b;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.contact-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin-bottom: 25px;
+}
+
+.contact-heading p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 50px;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.contact-card {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(203, 181, 139, 0.35);
+    border-radius: 16px;
+    padding: 40px 25px;
+    transition: transform 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-6px);
+    border-color: #cbb58b;
+}
+
+.contact-icon {
+    display: block;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.contact-card h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #cbb58b;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.contact-actions {
+    margin-top: 45px;
+}
+
+.contact-btn {
+    display: inline-block;
+    background-color: #cbb58b;
+    color: #202c24;
+    padding: 16px 32px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #f4ebd9;
+}
+
+.demo-note {
+    margin-top: 40px;
+    font-size: 13px;
+    color: #cbb58b;
+}
+
+/* İletişim - Mobil Uyumluluk */
+
+@media (max-width: 768px) {
+
+    .contact-section {
+        padding: 60px 20px;
+    }
+
+    .contact-subtitle {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .contact-heading h2 {
+        font-size: 34px;
+        margin-bottom: 20px;
+    }
+
+    .contact-heading p {
+        font-size: 16px;
+        margin-bottom: 35px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-card {
+        padding: 30px 20px;
+    }
+
+    .contact-card h3 {
+        font-size: 22px;
+    }
+
+    .contact-icon {
+        font-size: 30px;
+        margin-bottom: 15px;
+    }
+
+    .contact-actions {
+        margin-top: 30px;
+    }
+
+    .contact-btn {
+        width: 100%;
+        max-width: 320px;
+        box-sizing: border-box;
+    }
+
+    .demo-note {
+        margin-top: 30px;
+        font-size: 12px;
+    }
+
+}
+
+/* Rezervasyon Bölümü */
+
+.reservation-section {
+    background-color: #f4ebd9;
+    padding: 100px 20px;
+}
+
+.reservation-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.reservation-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.reservation-subtitle {
+    display: block;
+    color: #593c2b;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.reservation-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    color: #202c24;
+    margin-bottom: 20px;
+}
+
+.reservation-heading p {
+    color: #593c2b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.reservation-form {
+    background-color: #ffffff;
+    padding: 45px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.reservation-form .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
+    min-width: 0;
+}
+
+.reservation-form label {
+    color: #202c24;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.reservation-form input,
+.reservation-form select,
+.reservation-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    border: 1px solid #d8d0c2;
+    border-radius: 8px;
+    background-color: #fcfaf5;
+    color: #202c24;
+    font-family: inherit;
+    font-size: 16px;
+    transition: border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.reservation-form input:focus,
+.reservation-form select:focus,
+.reservation-form textarea:focus {
+    outline: none;
+    border-color: #202c24;
+    box-shadow: 0 0 0 3px rgba(32, 44, 36, 0.12);
+}
+
+.reservation-form .form-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.reservation-form textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.reservation-btn {
+    width: 100%;
+    padding: 18px;
+    background-color: #202c24;
+    color: #f4ebd9;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.reservation-btn:hover:not(:disabled) {
+    background-color: #364a3d;
+}
+
+.reservation-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.reservation-demo-note {
+    text-align: center;
+    color: #593c2b;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+/* Rezervasyon - Mobil Uyumluluk */
+
+@media (max-width: 768px) {
+
+    .reservation-section {
+        padding: 60px 20px;
+    }
+
+    .reservation-heading {
+        margin-bottom: 30px;
+    }
+
+    .reservation-subtitle {
+        font-size: 12px;
+        letter-spacing: 3px;
+    }
+
+    .reservation-heading h2 {
+        font-size: 34px;
+    }
+
+    .reservation-heading p {
+        font-size: 16px;
+    }
+
+    .reservation-form {
+        padding: 25px 20px;
+        border-radius: 16px;
+    }
+
+    .reservation-form .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .reservation-form .form-group {
+        margin-bottom: 20px;
+    }
+
+    .reservation-form label {
+        font-size: 14px;
+    }
+
+    .reservation-form input,
+    .reservation-form select,
+    .reservation-form textarea {
+        padding: 14px;
+        font-size: 16px;
+        min-width: 0;
+    }
+
+    .reservation-btn {
+        padding: 16px;
+        font-size: 15px;
+    }
+
+    .reservation-demo-note {
+        font-size: 12px;
+    }
+
+}
+
+/* Rezervasyon Onay Ekranı */
+
+.reservation-success {
+    background-color: #ffffff;
+    padding: 45px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+.reservation-success[hidden],
+.reservation-form[hidden] {
+    display: none;
+}
+
+.success-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    margin: 0 auto 25px;
+    background-color: #202c24;
+    color: #cbb58b;
+    border-radius: 50%;
+    font-size: 42px;
+}
+
+.reservation-success h3 {
+    font-family: Georgia, serif;
+    font-size: 36px;
+    color: #202c24;
+    margin-bottom: 20px;
+}
+
+#success-message {
+    color: #593c2b;
+    font-size: 17px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+.reservation-summary {
+    background-color: #f4ebd9;
+    border-radius: 12px;
+    padding: 15px 25px;
+    margin: 30px 0;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 18px 0;
+    border-bottom: 1px solid #d8d0c2;
+    color: #593c2b;
+}
+
+.summary-row:last-child {
+    border-bottom: none;
+}
+
+.summary-row strong {
+    color: #202c24;
+}
+
+#new-reservation-btn {
+    margin-top: 25px;
+}
+
+/* Rezervasyon onay ekranı - Mobil */
+
+@media (max-width: 768px) {
+
+    .reservation-success {
+        padding: 25px 20px;
+        border-radius: 16px;
+    }
+
+    .success-icon {
+        width: 65px;
+        height: 65px;
+        font-size: 34px;
+        margin-bottom: 20px;
+    }
+
+    .reservation-success h3 {
+        font-size: 28px;
+    }
+
+    #success-message {
+        font-size: 15px;
+    }
+
+    .reservation-summary {
+        padding: 10px 15px;
+        margin: 25px 0;
+    }
+
+    .summary-row {
+        font-size: 14px;
+        padding: 15px 0;
+    }
+
+    #new-reservation-btn {
+        margin-top: 20px;
+    }
+}
+
+/* Footer Tasarımı */
+
+.site-footer {
+    background-color: #202c24;
+    color: #f4ebd9;
+    padding: 60px 30px 25px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+}
+
+/* Footer Marka */
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 5px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.footer-logo span {
+    font-size: 10px;
+    font-weight: normal;
+    letter-spacing: 2px;
+    color: #cbb58b;
+}
+
+.footer-brand p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Footer Bağlantılar */
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.footer-links h3,
+.footer-info h3 {
+    color: #cbb58b;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #f4ebd9;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #cbb58b;
+}
+
+/* Footer İşletme Bilgileri */
+
+.footer-info p {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* Footer Alt Bilgi */
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 40px auto 0;
+    padding-top: 25px;
+    border-top: 1px solid rgba(203, 181, 139, 0.3);
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-bottom: 8px;
+}
+
+.footer-demo-note {
+    color: #cbb58b;
+}
+
+.footer-credit {
+    letter-spacing: 0.5px;
+}
+
+/* Footer - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    .site-footer {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .footer-logo {
+        align-items: center;
+        font-size: 28px;
+    }
+
+    .footer-links {
+        align-items: center;
+    }
+
+    .footer-links h3,
+    .footer-info h3 {
+        font-size: 17px;
+    }
+
+    .footer-bottom {
+        margin-top: 30px;
+        padding-top: 20px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}
+
+/* Yukarı Çık Butonu */
+
+.back-to-top {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+
+    width: 52px;
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #202c24;
+    color: #cbb58b;
+
+    border: 1px solid #cbb58b;
+    border-radius: 50%;
+
+    font-size: 28px;
+    cursor: pointer;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+
+    z-index: 1100;
+
+    transition: background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease;
+}
+
+.back-to-top[hidden] {
+    display: none;
+}
+
+.back-to-top:hover {
+    background-color: #cbb58b;
+    color: #202c24;
+    transform: translateY(-4px);
+}
+
+.back-to-top:focus-visible {
+    outline: 2px solid #cbb58b;
+    outline-offset: 4px;
+}
+
+/* Yukarı Çık Butonu - Mobil uyumluluk */
+
+@media (max-width: 768px) {
+
+    .back-to-top {
+        right: 15px;
+        bottom: 20px;
+
+        width: 44px;
+        height: 44px;
+
+        font-size: 24px;
+    }
+}
+input[type="date"],
+input[type="time"] {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    min-height: 52px;
+    box-sizing: border-box;
+    -webkit-appearance: none;
+    appearance: none;
+    font-size: 16px;
+}
+.date-time-wrapper {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+.date-time-placeholder {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #999;
+    font-size: 16px;
+    pointer-events: none;
+}
+
+.date-time-wrapper input:focus + .date-time-placeholder,
+.date-time-wrapper.has-value .date-time-placeholder {
+    display: none;
+}
+.date-time-wrapper input {
+    padding-right: 40px;
+}
+
+.date-time-wrapper::after {
+    content: "";
+    position: absolute;
+    right: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    pointer-events: none;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+}
+
+.date-time-wrapper:has(input[type="date"])::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23202b23' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='16' rx='2'/%3E%3Cpath d='M16 3v4M8 3v4M3 10h18'/%3E%3C/svg%3E");
+}
+
+.date-time-wrapper:has(input[type="time"])::after {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23202b23' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E");
+}
+
+.date-time-wrapper input::-webkit-calendar-picker-indicator {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 52px;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 2;
+}
+.date-time-wrapper:not(.has-value) input:not(:focus)::-webkit-datetime-edit {
+    opacity: 0;
+}
+
+.date-time-wrapper input:focus::-webkit-datetime-edit,
+.date-time-wrapper.has-value input::-webkit-datetime-edit {
+    opacity: 1;
+}
